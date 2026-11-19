@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact · Hannah J Photography</title>
+<meta name="description" content="Boulder photographer for portraits, families, events and pets.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="index.html"><span>Hannah J</span><small>Photography</small></a>
+  <button class="nav-toggle" aria-expanded="false" aria-controls="nav" aria-label="Menu"><span></span><span></span></button>
+  <nav id="nav"><a href="index.html">Home</a>
+<a href="portraits.html">Portraits</a>
+<a href="families.html">Families</a>
+<a href="events.html">Events</a>
+<a href="pets.html">Pets</a>
+<a href="albums.html">Albums</a>
+<a href="testimonials.html">Kind Words</a>
+<a href="contact.html" aria-current="page">Contact</a></nav>
+</header>
+<main>
+
+<section class="contact">
+  <div class="contact-img"><img src="images/gallery/86102ad314c2.jpg" width="1333" height="2000" alt="Portrait by Hannah J" loading="eager" decoding="async"></div>
+  <div class="contact-body">
+    <p class="eyebrow">Contact</p>
+    <h1>Let's shoot together</h1>
+    <p>Thank you for your interest in shooting with me! Use the form below to book a session or get more information about booking.</p>
+    <form class="form" data-mailto="YOUR-EMAIL@example.com" data-subject="New booking inquiry">
+      <div class="row">
+        <label>Name<input name="name" required autocomplete="name"></label>
+        <label>Email<input type="email" name="email" required autocomplete="email"></label>
+      </div>
+      <label>Type of session
+        <select name="session_type">
+          <option>Portrait</option><option>Family</option><option>Event</option><option>Pet</option><option>Graduation</option><option>Other</option>
+        </select>
+      </label>
+      <label>Message<textarea name="message" rows="5" required placeholder="Dates, location, number of people, anything you have in mind…"></textarea></label>
+      <button class="btn" type="submit">Send</button>
+      <p class="form-status" role="status"></p>
+    </form>
+    <ul class="contact-list">
+      <li><span>Instagram</span><a href="https://instagram.com/hsj.photo" target="_blank" rel="noopener">@hsj.photo</a></li>
+    </ul>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="footer-brand">Hannah J Photography</div>
+  <p>Boulder, CO</p>
+  <ul class="footer-links">
+    <li><a href="https://instagram.com/hsj.photo" target="_blank" rel="noopener">Instagram · @hsj.photo</a></li>
+  </ul>
+  <p class="copy">© <span id="year"></span> Hannah J Photography</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

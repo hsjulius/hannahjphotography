@@ -1,0 +1,1503 @@
+{
+ "galleries": {
+  "home": [
+   {
+    "src": "images/gallery/6108f8d6a4ee.jpg",
+    "w": 2000,
+    "h": 1333
+   },
+   {
+    "src": "images/gallery/041f689e578b.jpg",
+    "w": 2000,
+    "h": 1333
+   },
+   {
+    "src": "images/gallery/0fc57ea2354e.jpg",
+    "w": 2000,
+    "h": 1333
+   },
+   {
+    "src": "images/gallery/dbe85e90b25c.jpg",
+    "w": 2000,
+    "h": 1333
+   },
+   {
+    "src": "images/gallery/74b9d95bb809.jpg",
+    "w": 2000,
+    "h": 1333
+   },
+   {
+    "src": "images/gallery/7dfab212ae65.jpg",
+    "w": 2000,
+    "h": 1333
+   },
+   {
+    "src": "images/gallery/4c133a622818.jpg",
+    "w": 2000,
+    "h": 1333
+   },
+   {
+    "src": "images/gallery/a22ad406dee7.jpg",
+    "w": 2000,
+    "h": 1333
+   },
+   {
+    "src": "images/gallery/446c6b6b49cf.jpg",
+    "w": 2000,
+    "h": 1333
+   },
+   {
+    "src": "images/gallery/e833ef981ffc.jpg",
+    "w": 2000,
+    "h": 1333
+   },
+   {
+    "src": "images/gallery/3135a87ca40f.jpg",
+    "w": 2000,
+    "h": 1333
+   }
+  ],
+  "portraits": [
+   {
+    "src": "images/gallery/86102ad314c2.jpg",
+    "w": 1333,
+    "h": 2000
+   },
+   {
+    "src": "images/gallery/4b628c37979a.jpg",
+    "w": 2000,
+    "h": 1333
+   },
+   {
+    "src": "images/gallery/55296045f3e0.jpg",
+    "w": 1333,
+    "h": 2000
+   },
+   {
+    "src": "images/gallery/06e1378be3ab.jpg",
+    "w": 2000,
+    "h": 1333
+   },
+   {
+    "src": "images/gallery/80df015e0a89.jpg",
+    "w": 1333,
+    "h": 2000
+   },
+   {
+    "src": "images/gallery/84322802db61.jpg",
+    "w": 1333,
+    "h": 2000
+   },
+   {
+    "src": "images/gallery/0fc57ea2354e.jpg",
+    "w": 2000,
+    "h": 1333
+   },
+   {
+    "src": "images/gallery/e316dd841b4d.jpg",
+    "w": 1333,
+    "h": 2000
+   },
+   {
+    "src": "images/gallery/0408fe1ff73e.jpg",
+    "w": 1333,
+    "h": 2000
+   },
+   {
+    "src": "images/gallery/60fdec34979a.jpg",
+    "w": 2000,
+    "h": 1333
+   },
+   {
+    "src": "images/gallery/77499f8771d6.jpg",
+    "w": 2000,
+    "h": 1333
+   },
+   {
+    "src": "images/gallery/001f655bdf02.jpg",
+    "w": 1333,
+    "h": 2000
+   },
+   {
+    "src": "images/gallery/3135a87ca40f.jpg",
+    "w": 2000,
+    "h": 1333
+   },
+   {
+    "src": "images/gallery/7133dff86b2b.jpg",
+    "w": 2000,
+    "h": 1333
+   },
+   {
+    "src": "images/gallery/c2f1681fb723.jpg",
+    "w": 1333,
+    "h": 2000
+   },
+   {
+    "src": "images/gallery/184d30c45946.jpg",
+    "w": 1333,
+    "h": 2000
+   },
+   {
+    "src": "images/gallery/fc82e35b7410.jpg",
+    "w": 2000,
+    "h": 1333
+   },
+   {
+    "src": "images/gallery/bb9fd24935a6.jpg",
+    "w": 1333,
+    "h": 2000
+   },
+   {
+    "src": "images/gallery/1ecc4a32e9df.jpg",
+    "w": 1333,
+    "h": 2000
+   },
+   {
+    "src": "images/gallery/0979dab2e154.jpg",
+    "w": 1280,
+    "h": 1920
+   },
+   {
+    "src": "images/gallery/cb8044bb52a8.jpg",
+    "w": 2000,
+    "h": 1333
+   }
+  ],
+  "families": [
+   {
+    "src": "images/gallery/ad559a2369b6.jpg",
+    "w": 2000,
+    "h": 1333
+   },
+   {
+    "src": "images/gallery/55a8b48cd2f0.jpg",
+    "w": 2000,
+    "h": 1333
+   },
+   {
+    "src": "images/gallery/2d9a729dc0d8.jpg",
+    "w": 1333,
+    "h": 2000
+   },
+   {
+    "src": "images/gallery/e3790a0b9d09.jpg",
+    "w": 1333,
+    "h": 1999
+   },
+   {
+    "src": "images/gallery/45e2be582296.jpg",
+    "w": 1333,
+    "h": 2000
+   },
+   {
+    "src": "images/gallery/e82dc6ba0dcf.jpg",
+    "w": 1333,
+    "h": 2000
+   },
+   {
+    "src": "images/gallery/aac49619fd96.jpg",
+    "w": 2000,
+    "h": 1333
+   },
+   {
+    "src": "images/gallery/8d94b4f0ba1d.jpg",
+    "w": 1333,
+    "h": 2000
+   },
+   {
+    "src": "images/gallery/87d23d362289.jpg",
+    "w": 2000,
+    "h": 1333
+   },
+   {
+    "src": "images/gallery/1b5333b63dd3.jpg",
+    "w": 1333,
+    "h": 2000
+   },
+   {
+    "src": "images/gallery/87fb77732e75.jpg",
+    "w": 1333,
+    "h": 2000
+   },
+   {
+    "src": "images/gallery/4b76fbf34ecf.jpg",
+    "w": 2000,
+    "h": 1333
+   },
+   {
+    "src": "images/gallery/8212da7c0337.jpg",
+    "w": 1333,
+    "h": 2000
+   },
+   {
+    "src": "images/gallery/5e9613ee0906.jpg",
+    "w": 1333,
+    "h": 1999
+   },
+   {
+    "src": "images/gallery/122469d361e1.jpg",
+    "w": 2000,
+    "h": 1333
+   },
+   {
+    "src": "images/gallery/14a85a2d5ea4.jpg",
+    "w": 1333,
+    "h": 2000
+   },
+   {
+    "src": "images/gallery/5482529b21b3.jpg",
+    "w": 2000,
+    "h": 1333
+   },
+   {
+    "src": "images/gallery/48b78d61d628.jpg",
+    "w": 1333,
+    "h": 2000
+   },
+   {
+    "src": "images/gallery/3beb3025debc.jpg",
+    "w": 1333,
+    "h": 2000
+   },
+   {
+    "src": "images/gallery/5cc4e57f0d42.jpg",
+    "w": 2000,
+    "h": 1333
+   }
+  ],
+  "events": [
+   {
+    "src": "images/gallery/28069550f46b.jpg",
+    "w": 2000,
+    "h": 1333
+   },
+   {
+    "src": "images/gallery/3aad5cc51859.jpg",
+    "w": 2000,
+    "h": 1333
+   },
+   {
+    "src": "images/gallery/79af01a2d0a7.jpg",
+    "w": 2000,
+    "h": 1333
+   },
+   {
+    "src": "images/gallery/c000e8c97186.jpg",
+    "w": 2000,
+    "h": 1333
+   },
+   {
+    "src": "images/gallery/5d9747b3432d.jpg",
+    "w": 2000,
+    "h": 1333
+   },
+   {
+    "src": "images/gallery/e7ef1e899442.jpg",
+    "w": 1333,
+    "h": 2000
+   },
+   {
+    "src": "images/gallery/aa1535601dc5.jpg",
+    "w": 2000,
+    "h": 1333
+   },
+   {
+    "src": "images/gallery/279f637335fe.jpg",
+    "w": 2000,
+    "h": 1333
+   },
+   {
+    "src": "images/gallery/598c184fe64d.jpg",
+    "w": 1999,
+    "h": 1333
+   },
+   {
+    "src": "images/gallery/a82ce2b4c0be.jpg",
+    "w": 2000,
+    "h": 1333
+   },
+   {
+    "src": "images/gallery/933c2b7b2db0.jpg",
+    "w": 2000,
+    "h": 1333
+   },
+   {
+    "src": "images/gallery/6bb877126aa2.jpg",
+    "w": 2000,
+    "h": 1333
+   },
+   {
+    "src": "images/gallery/73a03fa81fa9.jpg",
+    "w": 2000,
+    "h": 1333
+   },
+   {
+    "src": "images/gallery/4c133a622818.jpg",
+    "w": 2000,
+    "h": 1333
+   },
+   {
+    "src": "images/gallery/5cbb46ee3720.jpg",
+    "w": 1333,
+    "h": 2000
+   },
+   {
+    "src": "images/gallery/621647fda9a5.jpg",
+    "w": 2000,
+    "h": 1333
+   },
+   {
+    "src": "images/gallery/69e7b5b7a1f5.jpg",
+    "w": 2000,
+    "h": 1333
+   },
+   {
+    "src": "images/gallery/5083c04874a4.jpg",
+    "w": 2000,
+    "h": 1333
+   },
+   {
+    "src": "images/gallery/bda1013d183c.jpg",
+    "w": 2000,
+    "h": 1333
+   },
+   {
+    "src": "images/gallery/0821d4d89e7e.jpg",
+    "w": 2000,
+    "h": 1333
+   }
+  ],
+  "pets": [
+   {
+    "src": "images/gallery/4a3d23d8af69.jpg",
+    "w": 2000,
+    "h": 1333
+   },
+   {
+    "src": "images/gallery/adf4e9fe9e60.jpg",
+    "w": 2000,
+    "h": 1333
+   },
+   {
+    "src": "images/gallery/31007538e408.jpg",
+    "w": 1333,
+    "h": 2000
+   },
+   {
+    "src": "images/gallery/b1376003df37.jpg",
+    "w": 2000,
+    "h": 1333
+   },
+   {
+    "src": "images/gallery/7dfab212ae65.jpg",
+    "w": 2000,
+    "h": 1333
+   },
+   {
+    "src": "images/gallery/9947af176beb.jpg",
+    "w": 2000,
+    "h": 1333
+   },
+   {
+    "src": "images/gallery/3b96a523862a.jpg",
+    "w": 2000,
+    "h": 1333
+   },
+   {
+    "src": "images/gallery/2cedd37867d0.jpg",
+    "w": 2000,
+    "h": 1333
+   },
+   {
+    "src": "images/gallery/4d046b3f6fb5.jpg",
+    "w": 1333,
+    "h": 2000
+   },
+   {
+    "src": "images/gallery/b90ed52fc8ac.jpg",
+    "w": 1333,
+    "h": 2000
+   },
+   {
+    "src": "images/gallery/d03f53d07cb0.jpg",
+    "w": 2000,
+    "h": 1333
+   },
+   {
+    "src": "images/gallery/d46ec91bc5b4.jpg",
+    "w": 2000,
+    "h": 1333
+   },
+   {
+    "src": "images/gallery/2eb6e5e4afda.jpg",
+    "w": 1280,
+    "h": 1920
+   },
+   {
+    "src": "images/gallery/2a4ae74c1c3e.jpg",
+    "w": 2000,
+    "h": 1333
+   },
+   {
+    "src": "images/gallery/c5a015437502.jpg",
+    "w": 2000,
+    "h": 1333
+   },
+   {
+    "src": "images/gallery/3d80f2010300.jpg",
+    "w": 2000,
+    "h": 1333
+   },
+   {
+    "src": "images/gallery/16f28127a25f.jpg",
+    "w": 1333,
+    "h": 1999
+   },
+   {
+    "src": "images/gallery/b7dbb33333bf.jpg",
+    "w": 1333,
+    "h": 2000
+   },
+   {
+    "src": "images/gallery/52c56ec53a0b.jpg",
+    "w": 2000,
+    "h": 1333
+   },
+   {
+    "src": "images/gallery/a320f6e12496.jpg",
+    "w": 1999,
+    "h": 1333
+   },
+   {
+    "src": "images/gallery/d60b25815f74.jpg",
+    "w": 1333,
+    "h": 2000
+   },
+   {
+    "src": "images/gallery/92b70738808a.jpg",
+    "w": 1333,
+    "h": 2000
+   },
+   {
+    "src": "images/gallery/f3d62e94b58d.jpg",
+    "w": 1333,
+    "h": 1999
+   },
+   {
+    "src": "images/gallery/387fa2568d08.jpg",
+    "w": 2000,
+    "h": 1333
+   },
+   {
+    "src": "images/gallery/8d43f06e6cb4.jpg",
+    "w": 1333,
+    "h": 2000
+   }
+  ]
+ },
+ "albums": [
+  {
+   "title": "Terri and Lenny's wedding",
+   "date": "September 20th, 2025",
+   "link": "https://hsjphoto.wixstudio.com/terri-and-lennys-wed",
+   "cover": {
+    "src": "images/albums/e8ab94b48ca0.jpg",
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "title": "Emily's Graduation",
+   "date": "June 6th, 2024",
+   "link": "https://hsjphoto.wixstudio.com/emilys-graduation",
+   "cover": {
+    "src": "images/albums/49280f7942e0.jpg",
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "title": "Marguerite's Graduation",
+   "date": "May 30th, 2024",
+   "link": "https://hsjphoto.wixstudio.com/marguerites-graduati",
+   "cover": {
+    "src": "images/albums/cb6b4bd9ab0a.jpg",
+    "w": 600,
+    "h": 900
+   }
+  },
+  {
+   "title": "Sailing Graduation",
+   "date": "May 20th, 2024",
+   "link": "https://hsjphoto.wixstudio.com/sailing-graduation",
+   "cover": {
+    "src": "images/albums/95f09e3389a9.jpg",
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "title": "Elizabeth's Graduation",
+   "date": "May 18th, 2024",
+   "link": "https://hsjphoto.wixstudio.com/elizabeths-graduatio",
+   "cover": {
+    "src": "images/albums/43420b824d23.jpg",
+    "w": 600,
+    "h": 900
+   }
+  },
+  {
+   "title": "Jordan's graduation",
+   "date": "May 18th, 2024",
+   "link": "https://hsjphoto.wixstudio.com/jordans-graduation",
+   "cover": {
+    "src": "images/albums/34bc520db649.jpg",
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "title": "Graham's graduation",
+   "date": "May 18th, 2024",
+   "link": "https://hsjphoto.wixstudio.com/grahams-graduation",
+   "cover": {
+    "src": "images/albums/3fce881c4247.jpg",
+    "w": 600,
+    "h": 900
+   }
+  },
+  {
+   "title": "Sylvie+Isabel Graduation",
+   "date": "May 18th, 2024",
+   "link": "https://hsjphoto.wixstudio.com/sylvieisabel-graduat",
+   "cover": {
+    "src": "images/albums/223e253dc14a.jpg",
+    "w": 600,
+    "h": 899
+   }
+  },
+  {
+   "title": "Nia Graduation",
+   "date": "May 17th, 2024",
+   "link": "https://hsjphoto.wixstudio.com/nia-graduation",
+   "cover": {
+    "src": "images/albums/5b9428dc9cab.jpg",
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "title": "Liliana's Graduation",
+   "date": "May 15th, 2024",
+   "link": "https://hsjphoto.wixstudio.com/lilianas-graduation",
+   "cover": {
+    "src": "images/albums/63d50576002b.jpg",
+    "w": 600,
+    "h": 900
+   }
+  },
+  {
+   "title": "Tevah's Graduation",
+   "date": "May 14th, 2024",
+   "link": "https://hsjphoto.wixstudio.com/tevahs-graduation",
+   "cover": {
+    "src": "images/albums/2ed82ee053ee.jpg",
+    "w": 899,
+    "h": 600
+   }
+  },
+  {
+   "title": "Sierra Graduation",
+   "date": "May 12th, 2024",
+   "link": "https://hsjphoto.wixstudio.com/sierra-graduation",
+   "cover": {
+    "src": "images/albums/882f5b21164d.jpg",
+    "w": 599,
+    "h": 899
+   }
+  },
+  {
+   "title": "Jiahua's Graduation",
+   "date": "May 12th, 2024",
+   "link": "https://hsjphoto.wixstudio.com/jiahuas-graduation",
+   "cover": {
+    "src": "images/albums/4a43df2d1f7c.jpg",
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "title": "Renee Graduation",
+   "date": "May 12th, 2024",
+   "link": "https://hsjphoto.wixstudio.com/renee-graduation",
+   "cover": {
+    "src": "images/albums/6a7f12053158.jpg",
+    "w": 600,
+    "h": 900
+   }
+  },
+  {
+   "title": "Max, Shea, Emily Graduation",
+   "date": "May 7th, 2024",
+   "link": "https://hsjphoto.wixstudio.com/max-shea-emily-gradu",
+   "cover": {
+    "src": "images/albums/158e0ada1855.jpg",
+    "w": 600,
+    "h": 900
+   }
+  },
+  {
+   "title": "Emily and Chris Graduation",
+   "date": "May 6th, 2024",
+   "link": "https://hsjphoto.wixstudio.com/emily-and-chris-grad",
+   "cover": {
+    "src": "images/albums/c6c21609740c.jpg",
+    "w": 600,
+    "h": 900
+   }
+  },
+  {
+   "title": "Bella Graduation",
+   "date": "May 1st, 2024",
+   "link": "https://hsjphoto.wixstudio.com/bella-graduation",
+   "cover": {
+    "src": "images/albums/c46602223ed4.jpg",
+    "w": 600,
+    "h": 900
+   }
+  },
+  {
+   "title": "Mezcla Dance Group",
+   "date": "April 18th, 2024",
+   "link": "https://hsjphoto.wixstudio.com/mezcla-dance-group",
+   "cover": {
+    "src": "images/albums/203eb29a25b5.jpg",
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "title": "Alef Beats",
+   "date": "May 2nd, 2023",
+   "link": "https://hsjphoto.editorx.io/alef-beats",
+   "cover": {
+    "src": "images/albums/968a83025b5e.jpg",
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "title": "Daebak Dance Group",
+   "date": "March 11th, 2023",
+   "link": "https://hsjphoto.editorx.io/daebak",
+   "cover": {
+    "src": "images/albums/05d3b13fb2e5.jpg",
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "title": "Badmaash Dance Group",
+   "date": "December 3rd, 2022",
+   "link": "https://hsjphoto.editorx.io/badmaash-dance-group",
+   "cover": {
+    "src": "images/albums/96cec4d0d08c.jpg",
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "title": "Daebak Dance Group",
+   "date": "March 12th, 2022",
+   "link": "https://hsjphoto.editorx.io/daebak-dance-group",
+   "cover": {
+    "src": "images/albums/f30deb72b283.jpg",
+    "w": 600,
+    "h": 899
+   }
+  },
+  {
+   "title": "Mezcla Dance Show",
+   "date": "March 2nd, 2022",
+   "link": "https://hsjphoto.wixsite.com/mezcla-dance-show",
+   "cover": {
+    "src": "images/albums/5eeb32301cbb.jpg",
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "title": "Fusion Dance Show",
+   "date": "February 23rd, 2022",
+   "link": "https://hsjphoto.wixsite.com/fusion-dance-show",
+   "cover": {
+    "src": "images/albums/ade9be060585.jpg",
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "title": "Imani",
+   "date": "December 7th, 2021",
+   "link": "https://hsjphoto.wixsite.com/imani",
+   "cover": {
+    "src": "images/albums/bb900d300e18.jpg",
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "title": "Tory",
+   "date": "December 6th, 2021",
+   "link": "https://hsjphoto.wixsite.com/tory",
+   "cover": {
+    "src": "images/albums/fe4ab5c02ba5.jpg",
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "title": "Elizabeth",
+   "date": "December 5th, 2021",
+   "link": "https://hsjphoto.wixsite.com/elizabeth",
+   "cover": {
+    "src": "images/albums/eed270da9570.jpg",
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "title": "Winston Volleyball",
+   "date": "November 29th, 2021",
+   "link": "https://hsjphoto.wixsite.com/winston-volleyball",
+   "cover": {
+    "src": "images/albums/0212958685c9.jpg",
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "title": "Nova",
+   "date": "October 10th, 2021",
+   "link": "https://hsjphoto.wixsite.com/nova",
+   "cover": {
+    "src": "images/albums/0fc57ea2354e.jpg",
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "title": "Susie & Lupin",
+   "date": "March 25th, 2020",
+   "link": "https://hsjphoto.wixsite.com/susie-lupin",
+   "cover": {
+    "src": "images/albums/accb78aaf171.jpg",
+    "w": 900,
+    "h": 561
+   }
+  },
+  {
+   "title": "Kate, Atticus, Millie, & Ivy",
+   "date": "March 23rd, 2020",
+   "link": "https://hsjphoto.wixsite.com/kate-atticus",
+   "cover": {
+    "src": "images/albums/8cb82e8897d9.jpg",
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "title": "Rachel, Ginny, & Cooper",
+   "date": "March 20th, 2020",
+   "link": "https://hsjphoto.wixsite.com/rachel-ginny-cooper",
+   "cover": {
+    "src": "images/albums/d0eb3aaa48b6.jpg",
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "title": "Camille, Rosie, & Nellie",
+   "date": "February 28th, 2020",
+   "link": "https://hsjphoto.wixsite.com/website-5",
+   "cover": {
+    "src": "images/albums/ea6e31798518.jpg",
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "title": "Into the Woods-Spring Musical",
+   "date": "February 14th, 2020",
+   "link": "https://hsjphoto.wixsite.com/website-3",
+   "cover": {
+    "src": "images/albums/279f637335fe.jpg",
+    "w": 899,
+    "h": 599
+   }
+  },
+  {
+   "title": "Pep Rally 2020",
+   "date": "January 15th, 2020",
+   "link": "https://hsjphoto.wixsite.com/pep-rally-2020",
+   "cover": {
+    "src": "images/albums/2d1cf95c88cf.jpg",
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "title": "Sense and Sensibility - Fall Play",
+   "date": "November 22nd, 2019",
+   "link": "https://hsjphoto.wixsite.com/sense-and-sensib-1",
+   "cover": {
+    "src": "images/albums/152b7f6c5097.jpg",
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "title": "Sinead 8th grade graduation",
+   "date": "November 9th, 2019",
+   "link": "https://hsjphoto.wixsite.com/sinead-8th-grade-1",
+   "cover": {
+    "src": "images/albums/bdfb7dd818ea.jpg",
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "title": "Deirdre and Mary",
+   "date": "September 14th, 2019",
+   "link": "https://hsjphoto.wixsite.com/deirdre-and-mary",
+   "cover": {
+    "src": "images/albums/982c8fced971.jpg",
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "title": "Tree House Humane Society",
+   "date": "June 30th, 2019",
+   "link": "https://hsjphoto.wixsite.com/tree-house-1",
+   "cover": {
+    "src": "images/albums/bd8b2a504c73.jpg",
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "title": "Baha'i Temple",
+   "date": "June 14th, 2019",
+   "link": "https://hsjphoto.wixsite.com/bahai-temple",
+   "cover": {
+    "src": "images/albums/7de9f6cb1d32.jpg",
+    "w": 900,
+    "h": 599
+   }
+  },
+  {
+   "title": "Maria",
+   "date": "June 9th, 2019",
+   "link": "https://hsjphoto.wixsite.com/maria",
+   "cover": {
+    "src": "images/albums/2e5470c2af31.jpg",
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "title": "Northside Prom",
+   "date": "June 7th, 2019",
+   "link": "https://hsjphoto.wixsite.com/northside-prom",
+   "cover": {
+    "src": "images/albums/d8be63d186aa.jpg",
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "title": "Amanda",
+   "date": "May 18th, 2019",
+   "link": "https://hsjphoto.wixsite.com/amanda",
+   "cover": {
+    "src": "images/albums/e7fd448c3068.jpg",
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "title": "INight",
+   "date": "March 30th, 2019",
+   "link": "https://hsjphoto.wixsite.com/inight",
+   "cover": {
+    "src": "images/albums/ae4be46cde56.jpg",
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "title": "Addam's Family - Spring Musical",
+   "date": "February 15th, 2018",
+   "link": "https://hsjphoto.wixsite.com/addams-family--s-1",
+   "cover": {
+    "src": "images/albums/af863f5f3e3f.jpg",
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "title": "Homecoming 2019",
+   "date": "January 19th, 2019",
+   "link": "https://hsjphoto.wixsite.com/homecoming-2019",
+   "cover": {
+    "src": "images/albums/364f00463cfe.jpg",
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "title": "Pep Rally 2019",
+   "date": "January 17th, 2019",
+   "link": "https://hsjphoto.wixsite.com/pep-rally-2019",
+   "cover": {
+    "src": "images/albums/bf7699ef90c5.jpg",
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "title": "Matthew",
+   "date": "December 26th, 2018",
+   "link": "https://hsjphoto.wixsite.com/matthew",
+   "cover": {
+    "src": "images/albums/c2f9946aea01.jpg",
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "title": "Sinai Christmas Party",
+   "date": "December 15th, 2018",
+   "link": "https://hsjphoto.wixsite.com/sinai-christmas",
+   "cover": {
+    "src": "images/albums/07eaaf2e98d8.jpg",
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "title": "Radium Girls - Fall Play",
+   "date": "December 1st, 2018",
+   "link": "https://hsjphoto.wixsite.com/radium-girls",
+   "cover": {
+    "src": "images/albums/e0993abf543b.jpg",
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "title": "Harry and Ginny",
+   "date": "November 11th, 2018",
+   "link": "https://hsjphoto.wixsite.com/harry-and-ginny",
+   "cover": {
+    "src": "images/albums/7a1d9839ebf9.jpg",
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "title": "Mary and Elyse",
+   "date": "October 21st, 2018",
+   "link": "https://hsjphoto.wixsite.com/mary-and-elyse",
+   "cover": {
+    "src": "images/albums/df02dfe8c93c.jpg",
+    "w": 900,
+    "h": 599
+   }
+  },
+  {
+   "title": "Halloween Dance 2018",
+   "date": "October 26th, 2018",
+   "link": "https://hsjphoto.wixsite.com/halloween-dance-2018",
+   "cover": {
+    "src": "images/albums/240a64f2a03f.jpg",
+    "w": 900,
+    "h": 599
+   }
+  },
+  {
+   "title": "Sahani, Sam, Annika, and Arjan",
+   "date": "October 21th, 2018",
+   "link": "https://hsjphoto.wixsite.com/sahani",
+   "cover": {
+    "src": "images/albums/ab9caaac0280.jpg",
+    "w": 600,
+    "h": 900
+   }
+  },
+  {
+   "title": "Kat, Maya, and Yana",
+   "date": "October 13th, 2018",
+   "link": "https://hsjphoto.wixsite.com/kat-maya-and-yana",
+   "cover": {
+    "src": "images/albums/5fa2eedaa989.jpg",
+    "w": 599,
+    "h": 900
+   }
+  },
+  {
+   "title": "Latino Fest 2018",
+   "date": "October 12th, 2018",
+   "link": "https://hsjphoto.wixsite.com/latino-fest-2018",
+   "cover": {
+    "src": "images/albums/73c61e3dc038.jpg",
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "title": "Chyna + Mia",
+   "date": "September 15th, 2018",
+   "link": "https://hsjphoto.wixsite.com/chyna-mia",
+   "cover": {
+    "src": "images/albums/189fecab7691.jpg",
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "title": "Sarah",
+   "date": "August 30th, 2018",
+   "link": "https://hsjphoto.wixsite.com/sarah",
+   "cover": {
+    "src": "images/albums/8efac10667c1.jpg",
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "title": "Vivian, Kate, and Joselyn",
+   "date": "August 29th, 2018",
+   "link": "https://hsjphoto.wixsite.com/vivian-kate-joselyn",
+   "cover": {
+    "src": "images/albums/c6405791d4d7.jpg",
+    "w": 900,
+    "h": 599
+   }
+  },
+  {
+   "title": "Rali",
+   "date": "August 21st, 2018",
+   "link": "https://hsjphoto.wixsite.com/rali",
+   "cover": {
+    "src": "images/albums/a24a5d9376c3.jpg",
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "title": "Jordan",
+   "date": "August 19th, 2018",
+   "link": "https://hsjphoto.wixsite.com/jordan-2",
+   "cover": {
+    "src": "images/albums/77061ffb7193.jpg",
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "title": "Camille's Dogs!",
+   "date": "August 3rd, 2018",
+   "link": "https://hsjphoto.wixsite.com/camilles-dogs",
+   "cover": {
+    "src": "images/albums/759ee8061bfb.jpg",
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "title": "Miranda",
+   "date": "July 17th, 2018",
+   "link": "https://hsjphoto.wixsite.com/miranda-1",
+   "cover": {
+    "src": "images/albums/942ba062654f.jpg",
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "title": "Sierra Nevada Mountains, Spain",
+   "date": "July 9th, 2018",
+   "link": "https://hsjphoto.wixsite.com/sierra-nevada",
+   "cover": {
+    "src": "images/albums/0d98d5bb15e8.jpg",
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "title": "Granada, Spain",
+   "date": "July 8th, 2018",
+   "link": "https://hsjphoto.wixsite.com/granada-spain",
+   "cover": {
+    "src": "images/albums/c791fe8cb3bd.jpg",
+    "w": 900,
+    "h": 706
+   }
+  },
+  {
+   "title": "Córdoba, Spain",
+   "date": "July 6th, 2018",
+   "link": "https://hsjphoto.wixsite.com/crdoba-spain",
+   "cover": {
+    "src": "images/albums/44da27bc6cb2.jpg",
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "title": "Alcázar of Seville",
+   "date": "July 3rd, 2018",
+   "link": "https://hsjphoto.wixsite.com/alczar-of-seville",
+   "cover": {
+    "src": "images/albums/64f3825ddee4.jpg",
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "title": "Seville Plaza de Toros",
+   "date": "July 3rd, 2018",
+   "link": "https://hsjphoto.wixsite.com/bullfighting-seville",
+   "cover": {
+    "src": "images/albums/a84be47c5a69.jpg",
+    "w": 899,
+    "h": 583
+   }
+  },
+  {
+   "title": "Royal Palace, Madrid",
+   "date": "July 1st, 2018",
+   "link": "https://hsjphoto.wixsite.com/royal-palace-madrid",
+   "cover": {
+    "src": "images/albums/edb655a8c0b5.jpg",
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "title": "Toledo, Spain",
+   "date": "June 29th-30th, 2018",
+   "link": "https://hsjphoto.wixsite.com/toledo-spain",
+   "cover": {
+    "src": "images/albums/b5b6f21f03a1.jpg",
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "title": "Park Guell, Barcelona",
+   "date": "June 28th, 2018",
+   "link": "https://hsjphoto.wixsite.com/park-guell-barcelona",
+   "cover": {
+    "src": "images/albums/457f00d7c54a.jpg",
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "title": "Hannah",
+   "date": "March 26th, 2018",
+   "link": "https://hsjphoto.wixsite.com/hannah",
+   "cover": {
+    "src": "images/albums/494019934eff.jpg",
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "title": "Tessa",
+   "date": "March 19th, 2018",
+   "link": "https://hsjphoto.wixsite.com/tessa",
+   "cover": {
+    "src": "images/albums/8ea1f3a7a5c0.jpg",
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "title": "INight 2018",
+   "date": "March 9th, 2018",
+   "link": "https://hsjphoto.wixsite.com/inight-2018",
+   "cover": {
+    "src": "images/albums/7cdc8786cccc.jpg",
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "title": "Miranda",
+   "date": "March 7th, 2018",
+   "link": "https://hsjphoto.wixsite.com/miranda",
+   "cover": {
+    "src": "images/albums/1feed913490a.jpg",
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "title": "Jordan",
+   "date": "March 3rd, 2018",
+   "link": "https://hsjphoto.wixsite.com/jordan-1",
+   "cover": {
+    "src": "images/albums/43938aaef3b6.jpg",
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "title": "Sound of Music-Spring Musical",
+   "date": "February 18th, 2018",
+   "link": "https://hsjphoto.wixsite.com/website-2",
+   "cover": {
+    "src": "images/albums/2d60afc5c0fa.jpg",
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "title": "Jared",
+   "date": "February 4th, 2018",
+   "link": "https://hsjphoto.wixsite.com/jared",
+   "cover": {
+    "src": "images/albums/12b6dd108a59.jpg",
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "title": "Sarah and Patrick",
+   "date": "February 1st, 2018",
+   "link": "https://hsjphoto.wixsite.com/sarah-and-patrick",
+   "cover": {
+    "src": "images/albums/f2a593570b82.jpg",
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "title": "Rali",
+   "date": "January 31st, 2018",
+   "link": "https://hsjphoto.wixsite.com/rali-2",
+   "cover": {
+    "src": "images/albums/b6a5eb588873.jpg",
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "title": "Carol",
+   "date": "January 22nd, 2018",
+   "link": "https://hsjphoto.wixsite.com/carol",
+   "cover": {
+    "src": "images/albums/56f4ecac6be7.jpg",
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "title": "Homecoming 2018",
+   "date": "January 19th, 2018",
+   "link": "https://hsjphoto.wixsite.com/homecoming-2018",
+   "cover": {
+    "src": "images/albums/113ecca7ca6b.jpg",
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "title": "Ruba, Gina, and Aviva",
+   "date": "January 11th, 2018",
+   "link": "https://hsjphoto.wixsite.com/ruba-gina-and-aviva",
+   "cover": {
+    "src": "images/albums/f2bc5a33d72e.jpg",
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "title": "Vivian and Kate",
+   "date": "January 6th, 2018",
+   "link": "https://hsjphoto.wixsite.com/vivian-and-kate-2",
+   "cover": {
+    "src": "images/albums/0c64a96a16c6.jpg",
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "title": "Ethan Biking",
+   "date": "January 2nd, 2018",
+   "link": "https://hsjphoto.wixsite.com/ethan-biking",
+   "cover": {
+    "src": "images/albums/9a3daa9a527c.jpg",
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "title": "Family",
+   "date": "December 30th, 2017",
+   "link": "https://hsjphoto.wixsite.com/family-1",
+   "cover": {
+    "src": "images/albums/2ca66e166c57.jpg",
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "title": "Camille",
+   "date": "December 26th, 2017",
+   "link": "https://hsjphoto.wixsite.com/camille",
+   "cover": {
+    "src": "images/albums/d38ffe5aa278.jpg",
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "title": "Zoolights 2017",
+   "date": "December 22nd, 2017",
+   "link": "https://hsjphoto.wixsite.com/zoolights-2017",
+   "cover": {
+    "src": "images/albums/af9ec86e8503.jpg",
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "title": "Laramie Project - Fall Play",
+   "date": "November 17th, 2017",
+   "link": "https://hsjphoto.wixsite.com/website",
+   "cover": {
+    "src": "images/albums/93d8565a954b.jpg",
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "title": "Halloween Dance 2017",
+   "date": "October 26th, 2017",
+   "link": "https://hsjphoto.wixsite.com/halloween-dance-2017",
+   "cover": {
+    "src": "images/albums/740136c73fa9.jpg",
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "title": "Ruba",
+   "date": "October 25th, 2017",
+   "link": "https://hsjphoto.wixsite.com/ruba",
+   "cover": {
+    "src": "images/albums/70d116d0e69f.jpg",
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "title": "Latino Fest 2017",
+   "date": "October 13th, 2017",
+   "link": "https://hsjphoto.wixsite.com/latino-fest-2017",
+   "cover": {
+    "src": "images/albums/46cca3006410.jpg",
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "title": "Rachel",
+   "date": "October 10th, 2017",
+   "link": "https://hsjphoto.wixsite.com/rachel",
+   "cover": {
+    "src": "images/albums/783aa665e36e.jpg",
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "title": "Rali",
+   "date": "September 15th, 2018",
+   "link": "https://hsjphoto.wixsite.com/rali-1",
+   "cover": {
+    "src": "images/albums/15bc2e536cde.jpg",
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "title": "Vivian and Kate",
+   "date": "August 31st, 2017",
+   "link": "https://hsjphoto.wixsite.com/vivian-and-kate-1",
+   "cover": {
+    "src": "images/albums/c02821b2f719.jpg",
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "title": "Siblings",
+   "date": "August 24th, 2017",
+   "link": "https://hsjphoto.wixsite.com/siblings",
+   "cover": {
+    "src": "images/albums/83bb652d8538.jpg",
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "title": "Zuza",
+   "date": "July 26th, 2017",
+   "link": "https://hsjphoto.wixsite.com/zuza",
+   "cover": {
+    "src": "images/albums/4b5b20e75e9a.jpg",
+    "w": 900,
+    "h": 600
+   }
+  },
+  {
+   "title": "Lauren and Alex",
+   "date": "July 6th, 2017",
+   "link": "https://hsjphoto.wixsite.com/lauren-and-alex",
+   "cover": {
+    "src": "images/albums/a05f53c882e2.jpg",
+    "w": 900,
+    "h": 600
+   }
+  }
+ ],
+ "covers": {
+  "portraits": {
+   "src": "images/gallery/d219513c8655.jpg",
+   "w": 1333,
+   "h": 2000
+  },
+  "families": {
+   "src": "images/gallery/55a8b48cd2f0.jpg",
+   "w": 2000,
+   "h": 1333
+  },
+  "events": {
+   "src": "images/gallery/cbcff922231f.jpg",
+   "w": 2000,
+   "h": 1333
+  },
+  "pets": {
+   "src": "images/gallery/d03f53d07cb0.jpg",
+   "w": 2000,
+   "h": 1333
+  }
+ }
+}
