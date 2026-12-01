@@ -17,6 +17,10 @@ FACEBOOK = "hannahJphotography"
 # Paste your Formspree form ID here (https://formspree.io, free) to have forms
 # send straight to your inbox. While blank, forms open the visitor's email app.
 FORMSPREE_ID = ""
+# tawk.to chat + visitor alerts. Paste the part of your widget code that comes
+# after "https://embed.tawk.to/", e.g. "PROPERTY_ID/WIDGET_ID".
+# While blank, no chat, tracking or privacy note is added to the site.
+TAWK_ID = "6b0f4e5d34cb763cfc39f57a/1k8psk713"
 
 NAV = [
     ("index.html", "Home"),
@@ -53,6 +57,32 @@ e = html.escape
 
 
 # ---------------------------------------------------------------- layout
+def tawk_script():
+    if not TAWK_ID:
+        return ""
+    return f"""
+<script>
+var Tawk_API = Tawk_API || {{}}, Tawk_LoadStart = new Date();
+(function () {{
+  var s = document.createElement("script");
+  s.async = true;
+  s.src = "https://embed.tawk.to/{e(TAWK_ID)}";
+  s.charset = "UTF-8";
+  s.setAttribute("crossorigin", "*");
+  document.head.appendChild(s);
+}})();
+</script>"""
+
+
+def privacy_note():
+    if not TAWK_ID:
+        return ""
+    return """
+  <p class="privacy">This site uses tawk.to for live chat and visitor alerts. It may use cookies and collect
+  information about your visit, such as your IP address, approximate location, device and the pages you view.
+  <a href="https://www.tawk.to/privacy-policy/" target="_blank" rel="noopener">tawk.to privacy policy</a></p>"""
+
+
 def page(fname, title, body, desc="Boulder photographer for portraits, families, events and pets."):
     nav = "\n".join(
         f'<a href="{href}"{" aria-current=" + chr(34) + "page" + chr(34) if href == fname else ""}>{label}</a>'
@@ -85,9 +115,9 @@ def page(fname, title, body, desc="Boulder photographer for portraits, families,
   <ul class="footer-links">
     <li><a href="https://instagram.com/{INSTAGRAM}" target="_blank" rel="noopener">Instagram · @{INSTAGRAM}</a></li>
   </ul>
-  <p class="copy">© <span id="year"></span> Hannah J Photography</p>
+  <p class="copy">© <span id="year"></span> Hannah J Photography</p>{privacy_note()}
 </footer>
-<script src="script.js"></script>
+<script src="script.js"></script>{tawk_script()}
 </body>
 </html>
 """

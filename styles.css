@@ -212,6 +212,7 @@ p { margin: 0 0 1em; }
 .footer-links a { text-decoration: none; }
 .footer-links a:hover { color: var(--ink); }
 .copy { font-size: .75rem; margin: 0; }
+.privacy { font-size: .75rem; max-width: 60ch; margin: 1rem auto 0; }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
