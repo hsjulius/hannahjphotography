@@ -118,7 +118,7 @@
       if (to) {
         const body = [...data.entries()]
           .filter(([, v]) => String(v).trim())
-          .map(([k, v]) => `${k.replace(/_/g, " ")}: ${v}`)
+          .map(([k, v]) => `${k.charAt(0).toUpperCase()}${k.slice(1).replace(/_/g, " ")}: ${v}`)
           .join("\n");
         window.location.href =
           `mailto:${to}?subject=${encodeURIComponent(form.dataset.subject || "Website message")}` +
