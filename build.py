@@ -11,7 +11,7 @@ ROOT = Path(__file__).parent
 C = json.loads((ROOT / "content.json").read_text())
 
 # ---------------------------------------------------------------- settings
-EMAIL = "YOUR-EMAIL@example.com"   # <- put your contact email here, then re-run build.py
+EMAIL = "hsjulius@gmail.com"   # form messages are addressed here; re-run build.py after changing it
 INSTAGRAM = "hsj.photo"
 FACEBOOK = "hannahJphotography"
 # Google Forms links, e.g. "https://docs.google.com/forms/d/e/FORM_ID/viewform".
