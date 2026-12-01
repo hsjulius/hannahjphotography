@@ -13,8 +13,8 @@ Then open http://localhost:8000
 - After any edit, run `python3 build.py` to regenerate the `.html` pages.
 
 ## Before going live
-1. In `build.py`, set `EMAIL` to your contact email.
-2. (Recommended) Create a free form at https://formspree.io and paste its ID into `FORMSPREE_ID`. Contact and testimonial submissions then arrive in your inbox. Without it, the forms open the visitor's email app.
+1. Create a Google Form for bookings (and one for testimonials). In each form's **Responses** tab, turn on email notifications for new responses.
+2. Paste their links into `BOOKING_FORM_URL` and `TESTIMONIAL_FORM_URL` in `build.py`.
 3. Run `python3 build.py`.
 
 ## Hosting (free options)

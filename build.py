@@ -14,13 +14,11 @@ C = json.loads((ROOT / "content.json").read_text())
 EMAIL = "YOUR-EMAIL@example.com"   # <- put your contact email here, then re-run build.py
 INSTAGRAM = "hsj.photo"
 FACEBOOK = "hannahJphotography"
-# Paste your Formspree form ID here (https://formspree.io, free) to have forms
-# send straight to your inbox. While blank, forms open the visitor's email app.
-FORMSPREE_ID = ""
-# tawk.to visitor alerts (the chat bubble is hidden in tawk_script below). Paste the part of your widget code that comes
-# after "https://embed.tawk.to/", e.g. "PROPERTY_ID/WIDGET_ID".
-# While blank, no chat, tracking or privacy note is added to the site.
-TAWK_ID = "6b0f4e5d34cb763cfc39f57a/1k8psk713"
+# Google Forms links, e.g. "https://docs.google.com/forms/d/e/FORM_ID/viewform".
+# Each one replaces the built-in form on its page. While blank, the built-in
+# form is shown, which opens the visitor's email app.
+BOOKING_FORM_URL = ""
+TESTIMONIAL_FORM_URL = ""
 
 NAV = [
     ("index.html", "Home"),
@@ -57,32 +55,16 @@ e = html.escape
 
 
 # ---------------------------------------------------------------- layout
-def tawk_script():
-    if not TAWK_ID:
-        return ""
-    return f"""
-<script>
-var Tawk_API = Tawk_API || {{}}, Tawk_LoadStart = new Date();
-// Visitor alerts only: hide the whole chat widget. Remove this line to show chat.
-Tawk_API.onLoad = function () {{ Tawk_API.hideWidget(); }};
-(function () {{
-  var s = document.createElement("script");
-  s.async = true;
-  s.src = "https://embed.tawk.to/{e(TAWK_ID)}";
-  s.charset = "UTF-8";
-  s.setAttribute("crossorigin", "*");
-  document.head.appendChild(s);
-}})();
-</script>"""
-
-
 def privacy_note():
-    if not TAWK_ID:
+    return forms_note()
+
+
+def forms_note():
+    if not (BOOKING_FORM_URL or TESTIMONIAL_FORM_URL):
         return ""
     return """
-  <p class="privacy">This site uses tawk.to for visitor alerts. It may use cookies and collect
-  information about your visit, such as your IP address, approximate location, device and the pages you view.
-  <a href="https://www.tawk.to/privacy-policy/" target="_blank" rel="noopener">tawk.to privacy policy</a></p>"""
+  <p class="privacy">This site uses Google Forms. Google processes the information you enter.
+  <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google privacy policy</a></p>"""
 
 
 def page(fname, title, body, desc="Boulder photographer for portraits, families, events and pets."):
@@ -119,7 +101,7 @@ def page(fname, title, body, desc="Boulder photographer for portraits, families,
   </ul>
   <p class="copy">© <span id="year"></span> Hannah J Photography</p>{privacy_note()}
 </footer>
-<script src="script.js"></script>{tawk_script()}
+<script src="script.js"></script>
 </body>
 </html>
 """
@@ -139,9 +121,17 @@ def gallery_grid(images, label):
 
 
 def form_attrs():
-    if FORMSPREE_ID:
-        return f'action="https://formspree.io/f/{FORMSPREE_ID}" method="POST"'
     return f'data-mailto="{EMAIL}"'
+
+
+def google_form(url, title):
+    if not url:
+        return ""
+    url = e(url.split("?")[0])
+    return f"""<div class="google-form">
+      <iframe src="{url}?embedded=true" title="{e(title)}">Loading…</iframe>
+      <p>Form not showing? <a href="{url}" target="_blank" rel="noopener">Open it in a new tab</a></p>
+    </div>"""
 
 
 # ---------------------------------------------------------------- pages
@@ -241,18 +231,7 @@ def testimonials():
   <figcaption><strong>{e(n)}</strong><span>{e(s)}</span></figcaption>
 </figure>''' for t, n, s in TESTIMONIALS
     )
-    body = f"""
-<section class="page-head">
-  <p class="eyebrow">Testimonials</p>
-  <h1>Kind words</h1>
-  <p>What clients have said about their sessions.</p>
-</section>
-<section class="section testimonials">{quotes}</section>
-
-<section class="section form-section" id="write">
-  <h2 class="section-title">Write a testimonial</h2>
-  <p class="center">Had a session with me? I'd love to hear how it went.</p>
-  <form class="form" {form_attrs()} data-subject="New testimonial">
+    form = google_form(TESTIMONIAL_FORM_URL, "Testimonial form") or f"""<form class="form" {form_attrs()} data-subject="New testimonial">
     <div class="row">
       <label>First name<input name="first_name" required autocomplete="given-name"></label>
       <label>Last name<input name="last_name" autocomplete="family-name"></label>
@@ -265,7 +244,19 @@ def testimonials():
     <label>Anything else you'd like to add? <span class="hint">Things I can improve on, people you know who might want sessions, etc.</span><textarea name="anything_else" rows="3"></textarea></label>
     <button class="btn" type="submit">Submit review</button>
     <p class="form-status" role="status"></p>
-  </form>
+  </form>"""
+    body = f"""
+<section class="page-head">
+  <p class="eyebrow">Testimonials</p>
+  <h1>Kind words</h1>
+  <p>What clients have said about their sessions.</p>
+</section>
+<section class="section testimonials">{quotes}</section>
+
+<section class="section form-section" id="write">
+  <h2 class="section-title">Write a testimonial</h2>
+  <p class="center">Had a session with me? I'd love to hear how it went.</p>
+  {form}
 </section>
 """
     return page("testimonials.html", "Kind Words · Hannah J Photography", body)
@@ -273,14 +264,7 @@ def testimonials():
 
 def contact():
     side = C["galleries"]["portraits"][0]
-    body = f"""
-<section class="contact">
-  <div class="contact-img">{img_tag(side, "Portrait by Hannah J", eager=True)}</div>
-  <div class="contact-body">
-    <p class="eyebrow">Contact</p>
-    <h1>Let's shoot together</h1>
-    <p>Thank you for your interest in shooting with me! Use the form below to book a session or get more information about booking.</p>
-    <form class="form" {form_attrs()} data-subject="New booking inquiry">
+    form = google_form(BOOKING_FORM_URL, "Booking form") or f"""<form class="form" {form_attrs()} data-subject="New booking inquiry">
       <div class="row">
         <label>Name<input name="name" required autocomplete="name"></label>
         <label>Email<input type="email" name="email" required autocomplete="email"></label>
@@ -293,7 +277,15 @@ def contact():
       <label>Message<textarea name="message" rows="5" required placeholder="Dates, location, number of people, anything you have in mind…"></textarea></label>
       <button class="btn" type="submit">Send</button>
       <p class="form-status" role="status"></p>
-    </form>
+    </form>"""
+    body = f"""
+<section class="contact">
+  <div class="contact-img">{img_tag(side, "Portrait by Hannah J", eager=True)}</div>
+  <div class="contact-body">
+    <p class="eyebrow">Contact</p>
+    <h1>Let's shoot together</h1>
+    <p>Thank you for your interest in shooting with me! Use the form below to book a session or get more information about booking.</p>
+    {form}
     <ul class="contact-list">
       <li><span>Instagram</span><a href="https://instagram.com/{INSTAGRAM}" target="_blank" rel="noopener">@{INSTAGRAM}</a></li>
     </ul>
