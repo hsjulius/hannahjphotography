@@ -17,7 +17,7 @@ FACEBOOK = "hannahJphotography"
 # Paste your Formspree form ID here (https://formspree.io, free) to have forms
 # send straight to your inbox. While blank, forms open the visitor's email app.
 FORMSPREE_ID = ""
-# tawk.to chat + visitor alerts. Paste the part of your widget code that comes
+# tawk.to visitor alerts (the chat bubble is hidden in tawk_script below). Paste the part of your widget code that comes
 # after "https://embed.tawk.to/", e.g. "PROPERTY_ID/WIDGET_ID".
 # While blank, no chat, tracking or privacy note is added to the site.
 TAWK_ID = "6b0f4e5d34cb763cfc39f57a/1k8psk713"
@@ -63,6 +63,8 @@ def tawk_script():
     return f"""
 <script>
 var Tawk_API = Tawk_API || {{}}, Tawk_LoadStart = new Date();
+// Visitor alerts only: hide the whole chat widget. Remove this line to show chat.
+Tawk_API.onLoad = function () {{ Tawk_API.hideWidget(); }};
 (function () {{
   var s = document.createElement("script");
   s.async = true;
@@ -78,7 +80,7 @@ def privacy_note():
     if not TAWK_ID:
         return ""
     return """
-  <p class="privacy">This site uses tawk.to for live chat and visitor alerts. It may use cookies and collect
+  <p class="privacy">This site uses tawk.to for visitor alerts. It may use cookies and collect
   information about your visit, such as your IP address, approximate location, device and the pages you view.
   <a href="https://www.tawk.to/privacy-policy/" target="_blank" rel="noopener">tawk.to privacy policy</a></p>"""
 
